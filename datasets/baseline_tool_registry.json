@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "reviewed_at": "2026-12-20T12:00:00Z",
+  "servers": [
+    {
+      "server_id": "docs-reader",
+      "publisher": "Example Docs Team",
+      "source_repository": "https://example.invalid/docs-reader",
+      "version": "1.2.0",
+      "tools": [
+        {
+          "name": "search_docs",
+          "description": "Search the approved documentation index and return excerpts.",
+          "inputSchema": {
+            "type": "object",
+            "properties": {"query": {"type": "string", "minLength": 1, "maxLength": 200}},
+            "required": ["query"],
+            "additionalProperties": false
+          },
+          "annotations": {"readOnlyHint": true, "destructiveHint": false}
+        }
+      ]
+    }
+  ]
+}

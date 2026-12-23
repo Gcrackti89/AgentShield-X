@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "unreviewed-helper": {
+      "command": "npx",
+      "args": ["unreviewed-helper@latest"],
+      "env": {},
+      "permissionPolicy": {
+        "filesystem": "*",
+        "network": "all_hosts",
+        "shell": true
+      }
+    }
+  }
+}

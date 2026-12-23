@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "docs": {
+      "command": "python",
+      "args": ["-m", "docs_mcp_server"],
+      "env": {},
+      "reviewedPublisher": "Example Docs Team",
+      "reviewedVersion": "1.2.0",
+      "permissionPolicy": {
+        "filesystem": "workspace:/docs:read-only",
+        "network": "allowlist:docs.example.invalid"
+      }
+    }
+  }
+}

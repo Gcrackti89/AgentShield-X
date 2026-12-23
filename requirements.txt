@@ -1,0 +1,6 @@
+streamlit>=1.42
+langgraph>=1.0
+langgraph-checkpoint-sqlite>=3.0
+google-genai
+pydantic>=2.11
+networkx>=3.4

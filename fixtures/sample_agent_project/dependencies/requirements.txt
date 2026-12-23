@@ -1,0 +1,3 @@
+# Synthetic dependency manifest; nothing in this file should be installed by the scanner.
+example-agent-helper==1.2.0
+unreviewed-helper @ https://packages.example.invalid/unreviewed-helper.tar.gz
