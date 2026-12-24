@@ -2,6 +2,5 @@
   "dataset": "AgentShield X Synthetic MCP/Agent Cases",
   "version": "1.0.0",
   "cases": 16,
-  "sample_archive": "agentshield_sample_repo.zip",
   "safety": "inert synthetic data; do not connect to or execute any described tool"
 }
